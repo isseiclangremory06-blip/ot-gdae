@@ -1,0 +1,2353 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Consulta Geral por RG</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Courier New", monospace;
+}
+
+body{
+    background:#efefef;
+    font-size:12px;
+}
+
+/* TOPO */
+
+.top-system{
+    width:100%;
+    background:#e5e5e5;
+    border-bottom:1px solid #bdbdbd;
+    padding:4px 0;
+}
+
+.top-container{
+    width:1080px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.top-links{
+    display:flex;
+    gap:10px;
+}
+
+.top-links a{
+    text-decoration:none;
+    color:#333;
+    font-size:12px;
+}
+
+.top-right{
+    display:flex;
+    gap:3px;
+    align-items:center;
+}
+
+.top-right select{
+    height:20px;
+}
+
+.top-right button{
+    height:20px;
+    width:25px;
+}
+
+/* HEADER */
+
+.header{
+    width:1080px;
+    margin:15px auto 0;
+    display:flex;
+    justify-content:space-between;
+}
+
+.logo-text h3{
+    color:red;
+    font-size:14px;
+    font-family:Arial;
+}
+
+.logo-text h1{
+    font-size:18px;
+    font-family:Arial;
+}
+
+.logo-right{
+    font-size:9px;
+    text-align:right;
+    font-family:Arial;
+}
+
+/* LINHA */
+
+.black-line{
+    width:1080px;
+    height:3px;
+    background:black;
+    margin:12px auto;
+}
+
+/* CONTAINER */
+
+.container{
+    width:1080px;
+    margin:auto;
+}
+
+/* CABEÇALHO */
+
+.info-top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:25px;
+}
+
+.info-left{
+    line-height:18px;
+}
+
+.info-center{
+    text-align:center;
+    line-height:18px;
+}
+
+.info-right{
+    line-height:18px;
+}
+
+/* FORM */
+
+.form-area{
+    margin-top:20px;
+    margin-left:30px;
+}
+
+.form-line{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.form-line input{
+    height:20px;
+    border:2px solid #333;
+    background:white;
+    padding-left:4px;
+}
+
+#dadosServidor{
+    margin-top:80px;
+    margin-left:40px;
+    white-space:pre;
+}
+
+.input-rg{
+    width:95px;
+}
+
+.input-dc{
+    width:45px;
+}
+
+.input-uf{
+    width:45px;
+}
+
+/* RODAPÉ */
+
+.footer-text{
+    margin-top:40px;
+    text-align:center;
+    font-size:13px;
+}
+
+/* BOTÕES */
+
+.buttons{
+    margin-top:10px;
+    display:flex;
+    justify-content:center;
+    gap:60px;
+}
+
+.buttons button{
+    width:115px;
+    height:26px;
+    background:#9fb2dc;
+    border:2px solid #333;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:12px;
+}
+
+.buttons button:hover{
+    background:#7e98d1;
+}
+
+.linha-rt{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    height:18px;
+    margin:0;
+    padding:0;
+}
+
+.input-si-rt{
+    width:14px;
+    height:14px;
+    text-align:center;
+    font-family:"Courier New", monospace;
+    font-size:11px;
+    padding:0;
+    margin:0;
+}
+
+.texto-rt{
+    font-family:"Courier New", monospace;
+    font-size:12px;
+    line-height:12px;
+    white-space:pre;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- TOPO -->
+
+<div class="top-system">
+
+    <div class="top-container">
+
+        <div class="top-links">
+
+            <a href="#">Portal do Governo</a>
+
+            <a href="#">Cidadão.SP</a>
+
+            <a href="#">Investimentos.SP</a>
+
+        </div>
+
+        <div class="top-right">
+
+            <select>
+                <option>Destaques:</option>
+            </select>
+
+            <button>OK</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- HEADER -->
+
+<div class="header">
+
+    <div class="logo-text">
+
+        <h3>Governo do Estado de São Paulo</h3>
+
+        <h1>Secretaria da Educação</h1>
+
+    </div>
+
+    <div class="logo-right">
+
+        GOVERNO DO ESTADO DE SÃO PAULO
+        <br>
+        Secretaria da Educação
+
+    </div>
+
+</div>
+
+<!-- LINHA -->
+
+<div class="black-line"></div>
+
+<!-- CONTAINER -->
+
+<div class="container">
+
+    <!-- TOPO -->
+
+    <div class="info-top">
+
+        <div class="info-left">
+
+            TPAEM11
+            <br>
+
+            07.5.0
+
+        </div>
+
+        <div class="info-center">
+
+            SECRETARIA DA EDUCACAO - CADASTRO FUNCIONAL
+            <br>
+
+            C O L E T A &nbsp;&nbsp; D E &nbsp;&nbsp; R . G
+            <br>
+
+            CONSULTA GERAL POR R.G.
+
+        </div>
+
+        <div class="info-right">
+
+            21/05/26
+            <br>
+
+            17:03:08
+
+        </div>
+
+    </div>
+
+    <!-- FORM -->
+
+    <div class="form-area">
+
+        <div class="form-line">
+
+    <label>
+        R.G. :
+    </label>
+
+    <input type="text" id="campoRG" class="input-rg">
+
+    <label>
+        DC.:
+    </label>
+
+    <input
+        type="text"
+        class="input-dc"
+    >
+
+    <label>
+        UF.:
+    </label>
+
+    <input
+        type="text"
+        class="input-uf"
+    >
+
+</div>
+
+<!-- AREA DOS DADOS -->
+
+<div id="dadosServidor"></div>
+
+    </div>
+
+    <!-- TEXTO -->
+
+    <div class="footer-text">
+
+        &lt;ENTER&gt; CONTINUAR
+        &nbsp;&nbsp;
+
+        &lt;CLEAR&gt; RETORNAR
+        &nbsp;&nbsp;
+
+        &lt;PF12&gt; ENCERRAR
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+        OPCAO
+
+    </div>
+
+    <!-- BOTÕES -->
+
+    <div class="buttons">
+
+        <button onclick="consultarRG()">
+    Continuar
+</button>
+
+        <button onclick="history.back()">
+            Menu Principal
+        </button>
+
+        <button>
+            Retornar (Clear)
+        </button>
+
+        <button>
+            Voltar (F8)
+        </button>
+
+        <button onclick="window.location.href='index.html'">
+            Encerrar
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+const servidores = {
+
+/* =========================================================
+   30 REGISTROS - COMISSAO
+========================================================= */
+
+"100000000001":{
+
+nome:"EFRAIM SALVIANO MARCELINO SANTOS",
+
+cargo:"ASSISTENTE TECNICO",
+
+tipo:"COMISSAO",
+
+subq:"SQC-I",
+
+qse:"QSE",
+
+ua:"39734",
+
+diretoria:"DIRETORIA DE ENSINO CENTRO",
+
+municipio:"SAO PAULO",
+
+di:"1",
+
+faixa:"VII",
+
+campo:"CLASSE",
+
+nomeacao:"EFETIVO",
+
+jornada:"BASICA",
+
+dtPosse:"17/01/2006",
+
+exercicio:"13/02/2006",
+
+banco:"001 BANCO DO BRASIL",
+
+agencia:"0467",
+
+conta:"0109138-7"
+
+},
+
+"100000000002":{
+tipo:"COMISSAO",
+nome:"MARCOS ANTONIO SILVA",
+cargo:"DIRETOR TECNICO",
+rg:"02-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"45872",
+diretoria:"DIRETORIA DE ENSINO NORTE",
+municipio:"GUARULHOS"
+},
+
+"100000000003":{
+tipo:"COMISSAO",
+nome:"CARLA REGINA SOUZA",
+cargo:"ASSISTENTE TECNICO",
+rg:"03-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"56874",
+diretoria:"DIRETORIA DE ENSINO LESTE",
+municipio:"SUZANO"
+},
+
+"100000000004":{
+tipo:"COMISSAO",
+nome:"RICARDO ALMEIDA LIMA",
+cargo:"SUPERVISOR TECNICO",
+rg:"04-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"98563",
+diretoria:"DIRETORIA DE ENSINO OESTE",
+municipio:"OSASCO"
+},
+
+"100000000005":{
+tipo:"COMISSAO",
+nome:"PATRICIA FERNANDES",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"05-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"78451",
+diretoria:"DIRETORIA DE ENSINO CAMPINAS",
+municipio:"CAMPINAS"
+},
+
+"100000000006":{
+tipo:"COMISSAO",
+nome:"RENATO BARBOSA COSTA",
+cargo:"DIRETOR ADMINISTRATIVO",
+rg:"06-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"63214",
+diretoria:"DIRETORIA DE ENSINO BAURU",
+municipio:"BAURU"
+},
+
+"100000000007":{
+tipo:"COMISSAO",
+nome:"JULIANA CRISTINA ALVES",
+cargo:"SUPERVISOR DE ENSINO",
+rg:"07-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"21478",
+diretoria:"DIRETORIA DE ENSINO SANTOS",
+municipio:"SANTOS"
+},
+
+"100000000008":{
+tipo:"COMISSAO",
+nome:"FERNANDO GOMES ROCHA",
+cargo:"ASSISTENTE TECNICO",
+rg:"08-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"99874",
+diretoria:"DIRETORIA DE ENSINO RIBEIRAO PRETO",
+municipio:"RIBEIRAO PRETO"
+},
+
+"100000000009":{
+tipo:"COMISSAO",
+nome:"LUCIANA MARTINS",
+cargo:"DIRETOR REGIONAL",
+rg:"09-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"78542",
+diretoria:"DIRETORIA DE ENSINO SOROCABA",
+municipio:"SOROCABA"
+},
+
+"100000000010":{
+tipo:"COMISSAO",
+nome:"GUSTAVO HENRIQUE LOPES",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"10-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"36541",
+diretoria:"DIRETORIA DE ENSINO PIRACICABA",
+municipio:"PIRACICABA"
+},
+
+"100000000011":{
+tipo:"COMISSAO",
+nome:"PAULO ROBERTO FERREIRA",
+cargo:"SUPERVISOR TECNICO",
+rg:"11-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"41258",
+diretoria:"DIRETORIA DE ENSINO ABC",
+municipio:"SANTO ANDRE"
+},
+
+"100000000012":{
+tipo:"COMISSAO",
+nome:"VANESSA ALMEIDA COSTA",
+cargo:"ASSISTENTE TECNICO",
+rg:"12-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"65412",
+diretoria:"DIRETORIA DE ENSINO ITAPEVI",
+municipio:"ITAPEVI"
+},
+
+"100000000013":{
+tipo:"COMISSAO",
+nome:"RAFAEL MENDES SILVA",
+cargo:"DIRETOR ADMINISTRATIVO",
+rg:"13-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"78945",
+diretoria:"DIRETORIA DE ENSINO JUNDIAI",
+municipio:"JUNDIAI"
+},
+
+"100000000014":{
+tipo:"COMISSAO",
+nome:"MONICA APARECIDA LIMA",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"14-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"32147",
+diretoria:"DIRETORIA DE ENSINO TAUBATE",
+municipio:"TAUBATE"
+},
+
+"100000000015":{
+tipo:"COMISSAO",
+nome:"RODRIGO ALVES PEREIRA",
+cargo:"SUPERVISOR TECNICO",
+rg:"15-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"74125",
+diretoria:"DIRETORIA DE ENSINO ARARAQUARA",
+municipio:"ARARAQUARA"
+},
+
+"100000000016":{
+tipo:"COMISSAO",
+nome:"SILVIA CRISTINA MORAES",
+cargo:"ASSISTENTE TECNICO",
+rg:"16-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"85214",
+diretoria:"DIRETORIA DE ENSINO MARILIA",
+municipio:"MARILIA"
+},
+
+"100000000017":{
+tipo:"COMISSAO",
+nome:"EDUARDO LIMA COSTA",
+cargo:"DIRETOR TECNICO",
+rg:"17-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"65478",
+diretoria:"DIRETORIA DE ENSINO SAO VICENTE",
+municipio:"SAO VICENTE"
+},
+
+"100000000018":{
+tipo:"COMISSAO",
+nome:"PRISCILA FERNANDES",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"18-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"95124",
+diretoria:"DIRETORIA DE ENSINO DIADEMA",
+municipio:"DIADEMA"
+},
+
+"100000000019":{
+tipo:"COMISSAO",
+nome:"TIAGO HENRIQUE SILVA",
+cargo:"SUPERVISOR TECNICO",
+rg:"19-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"35741",
+diretoria:"DIRETORIA DE ENSINO MAUA",
+municipio:"MAUA"
+},
+
+"100000000020":{
+tipo:"COMISSAO",
+nome:"AMANDA GOMES ROCHA",
+cargo:"ASSISTENTE TECNICO",
+rg:"20-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"75369",
+diretoria:"DIRETORIA DE ENSINO BARRETOS",
+municipio:"BARRETOS"
+},
+
+"100000000021":{
+tipo:"COMISSAO",
+nome:"DANIEL PEREIRA COSTA",
+cargo:"DIRETOR REGIONAL",
+rg:"21-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"25874",
+diretoria:"DIRETORIA DE ENSINO FRANCA",
+municipio:"FRANCA"
+},
+
+"100000000022":{
+tipo:"COMISSAO",
+nome:"ROSELI APARECIDA SOUZA",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"22-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"96325",
+diretoria:"DIRETORIA DE ENSINO LIMEIRA",
+municipio:"LIMEIRA"
+},
+
+"100000000023":{
+tipo:"COMISSAO",
+nome:"FELIPE MARTINS ALVES",
+cargo:"SUPERVISOR DE ENSINO",
+rg:"23-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"14785",
+diretoria:"DIRETORIA DE ENSINO RIO CLARO",
+municipio:"RIO CLARO"
+},
+
+"100000000024":{
+tipo:"COMISSAO",
+nome:"ELIANA FERNANDES COSTA",
+cargo:"ASSISTENTE TECNICO",
+rg:"24-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"65478",
+diretoria:"DIRETORIA DE ENSINO CATANDUVA",
+municipio:"CATANDUVA"
+},
+
+"100000000025":{
+tipo:"COMISSAO",
+nome:"ALEX SANDRO BARBOSA",
+cargo:"DIRETOR ADMINISTRATIVO",
+rg:"25-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"78965",
+diretoria:"DIRETORIA DE ENSINO BOTUCATU",
+municipio:"BOTUCATU"
+},
+
+"100000000026":{
+tipo:"COMISSAO",
+nome:"MARCIA HELENA LIMA",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"26-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"21456",
+diretoria:"DIRETORIA DE ENSINO ASSIS",
+municipio:"ASSIS"
+},
+
+"100000000027":{
+tipo:"COMISSAO",
+nome:"VINICIUS GOMES PEREIRA",
+cargo:"SUPERVISOR TECNICO",
+rg:"27-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"87412",
+diretoria:"DIRETORIA DE ENSINO TUPA",
+municipio:"TUPA"
+},
+
+"100000000028":{
+tipo:"COMISSAO",
+nome:"LETICIA MORAES SILVA",
+cargo:"ASSISTENTE TECNICO",
+rg:"28-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"96587",
+diretoria:"DIRETORIA DE ENSINO AVARE",
+municipio:"AVARE"
+},
+
+"100000000029":{
+tipo:"COMISSAO",
+nome:"HUGO FERNANDO ALVES",
+cargo:"DIRETOR TECNICO",
+rg:"29-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"74128",
+diretoria:"DIRETORIA DE ENSINO ITU",
+municipio:"ITU"
+},
+
+"100000000030":{
+tipo:"COMISSAO",
+nome:"SANDRA CRISTINA COSTA",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"30-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"35714",
+diretoria:"DIRETORIA DE ENSINO MOGI DAS CRUZES",
+municipio:"MOGI DAS CRUZES"
+},
+
+/* =========================================================
+   30 REGISTROS - PROFESSORES
+========================================================= */
+
+
+"123456789":{ 
+tipo:"PROFESSOR",
+nome:"CARLOS EDUARDO SILVA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"31-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"12345",
+diretoria:"CAMPINAS",
+municipio:"CAMPINAS"
+},
+
+"234567891":{
+tipo:"PROFESSOR",
+nome:"ANA PAULA FERNANDES",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"32-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"45678",
+diretoria:"GUARULHOS",
+municipio:"GUARULHOS"
+},
+
+"345678912":{
+tipo:"PROFESSOR",
+nome:"MARCOS VINICIUS COSTA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"33-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"78954",
+diretoria:"SANTOS",
+municipio:"SANTOS"
+},
+
+"456789123":{
+tipo:"PROFESSOR",
+nome:"PATRICIA ALMEIDA SOUZA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"34-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"95124",
+diretoria:"OSASCO",
+municipio:"OSASCO"
+},
+
+"567891234":{
+tipo:"PROFESSOR",
+nome:"FERNANDO HENRIQUE LIMA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"35-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"35741",
+diretoria:"SOROCABA",
+municipio:"SOROCABA"
+},
+
+"678912345":{
+tipo:"PROFESSOR",
+nome:"JULIANA MARTINS ROCHA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"36-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"85214",
+diretoria:"BAURU",
+municipio:"BAURU"
+},
+
+"789123456":{
+tipo:"PROFESSOR",
+nome:"RICARDO GOMES SILVA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"37-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"75369",
+diretoria:"PIRACICABA",
+municipio:"PIRACICABA"
+},
+
+"891234567":{
+tipo:"PROFESSOR",
+nome:"LUCAS FERNANDES COSTA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"38-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"45632",
+diretoria:"RIBEIRAO PRETO",
+municipio:"RIBEIRAO PRETO"
+},
+
+"912345678":{
+tipo:"PROFESSOR",
+nome:"MONICA CRISTINA ALVES",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"39-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"95175",
+diretoria:"TAUBATE",
+municipio:"TAUBATE"
+},
+
+"135792468":{
+tipo:"PROFESSOR",
+nome:"PAULO SERGIO LIMA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"40-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"35789",
+diretoria:"ABC",
+municipio:"SANTO ANDRE"
+},
+
+"246813579":{
+tipo:"PROFESSOR",
+nome:"RENATA SOARES BARBOSA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"41-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"25874",
+diretoria:"ITAPEVI",
+municipio:"ITAPEVI"
+},
+
+"357924681":{
+tipo:"PROFESSOR",
+nome:"JOSE ROBERTO COSTA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"42-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"96325",
+diretoria:"JUNDIAI",
+municipio:"JUNDIAI"
+},
+
+"468135792":{
+tipo:"PROFESSOR",
+nome:"MARIANA FERREIRA LOPES",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"43-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"14785",
+diretoria:"ARARAQUARA",
+municipio:"ARARAQUARA"
+},
+
+"579246813":{
+tipo:"PROFESSOR",
+nome:"GABRIEL HENRIQUE SOUZA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"44-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"65478",
+diretoria:"PRESIDENTE PRUDENTE",
+municipio:"PRESIDENTE PRUDENTE"
+},
+
+"681357924":{
+tipo:"PROFESSOR",
+nome:"VANESSA APARECIDA LIMA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"45-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"78965",
+diretoria:"MARILIA",
+municipio:"MARILIA"
+},
+
+"792468135":{
+tipo:"PROFESSOR",
+nome:"ANDRE LUIZ MARTINS",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"46-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"21456",
+diretoria:"SAO CARLOS",
+municipio:"SAO CARLOS"
+},
+
+"813579246":{
+tipo:"PROFESSOR",
+nome:"SILVIA CRISTINA ALMEIDA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"47-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"87412",
+diretoria:"FRANCA",
+municipio:"FRANCA"
+},
+
+"924681357":{
+tipo:"PROFESSOR",
+nome:"FABIO HENRIQUE ROCHA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"48-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"96587",
+diretoria:"LIMEIRA",
+municipio:"LIMEIRA"
+},
+
+"147258369":{
+tipo:"PROFESSOR",
+nome:"ROSELI APARECIDA SOUZA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"49-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"74128",
+diretoria:"CATANDUVA",
+municipio:"CATANDUVA"
+},
+
+"258369147":{
+tipo:"PROFESSOR",
+nome:"TIAGO ALVES PEREIRA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"50-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"35714",
+diretoria:"BOTUCATU",
+municipio:"BOTUCATU"
+},
+
+"369147258":{
+tipo:"PROFESSOR",
+nome:"LETICIA FERNANDES LIMA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"51-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"95111",
+diretoria:"ASSIS",
+municipio:"ASSIS"
+},
+
+"471582693":{
+tipo:"PROFESSOR",
+nome:"DANIEL GOMES COSTA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"52-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"45677",
+diretoria:"TUPA",
+municipio:"TUPA"
+},
+
+"582693471":{
+tipo:"PROFESSOR",
+nome:"MARCIA HELENA BARBOSA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"53-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"75331",
+diretoria:"AVARE",
+municipio:"AVARE"
+},
+
+"693471582":{
+tipo:"PROFESSOR",
+nome:"EDUARDO MARTINS SILVA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"54-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"85225",
+diretoria:"ITU",
+municipio:"ITU"
+},
+
+"714825936":{
+tipo:"PROFESSOR",
+nome:"PRISCILA ALMEIDA ROCHA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"55-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"21499",
+diretoria:"MOGI DAS CRUZES",
+municipio:"MOGI DAS CRUZES"
+},
+
+"825936147":{
+tipo:"PROFESSOR",
+nome:"HUGO FERNANDO COSTA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"56-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"65499",
+diretoria:"DIADEMA",
+municipio:"DIADEMA"
+},
+
+"936147258":{
+tipo:"PROFESSOR",
+nome:"ELIANA CRISTINA SOUZA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"57-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"74155",
+diretoria:"MAUA",
+municipio:"MAUA"
+},
+
+"159357486":{
+tipo:"PROFESSOR",
+nome:"VINICIUS HENRIQUE ALVES",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"58-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"35777",
+diretoria:"BARRETOS",
+municipio:"BARRETOS"
+},
+
+"357159486":{
+tipo:"PROFESSOR",
+nome:"SANDRA APARECIDA LIMA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"59-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"95144",
+diretoria:"SAO JOSE DOS CAMPOS",
+municipio:"SAO JOSE DOS CAMPOS"
+},
+
+"486159357":{
+tipo:"PROFESSOR",
+nome:"ALEXANDRE PEREIRA ROCHA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"60-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"45655",
+diretoria:"JACAREI",
+municipio:"JACAREI"
+},
+
+};
+
+const campoRG =
+document.getElementById("campoRG");
+
+const container =
+document.querySelector(".container");
+
+/* =========================
+   CONSULTAR
+========================= */
+
+let telaAtual = "";
+
+function consultarRG(){
+
+    const rg =
+    campoRG.value.trim();
+
+    const servidor =
+    servidores[rg];
+
+    if(!servidor){
+
+        alert("RG NÃO ENCONTRADO");
+
+        return;
+    }
+
+    /* SALVA TEMPORARIO */
+
+    localStorage.setItem(
+        "servidorSelecionado",
+        JSON.stringify(servidor)
+    );
+
+    /* MOSTRA MENU */
+
+    mostrarMenu();
+
+}
+
+/* =========================
+   MENU IGUAL PRODESP
+========================= */
+
+function mostrarMenu(){
+
+    const menuHTML = `
+
+<div id="menuOpcoes" style="
+width:260px;
+margin:20px auto;
+font-size:14px;
+line-height:22px;
+">
+
+<pre>
++---POSICIONE CURSOR----+
+ <input
+type="text"
+id="linha1"
+maxlength="1"
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+> 01 - FUNCIONAL
+ <input
+type="text"
+id="linha2"
+maxlength="1"
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+> 02 - EVENTOS
+ <input
+type="text"
+id="linha3"
+maxlength="1"
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+> 03 - PESSOAL
+ <input
+type="text"
+id="linha4"
+maxlength="1"
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+> 04 - CONV FAZENDA
+ <input
+type="text"
+id="linha5"
+maxlength="1"
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+> 05 - HISTORICO
++-------------------------+
+</pre>
+
+</div>
+
+`;
+
+    const menuExistente =
+    document.getElementById("menuOpcoes");
+
+    if(menuExistente){
+
+        menuExistente.remove();
+
+    }
+
+    const div =
+    document.createElement("div");
+
+    div.innerHTML = menuHTML;
+
+    const footer =
+    document.querySelector(".footer-text");
+
+    container.insertBefore(div, footer);
+
+    /* ENTER NA OPCAO */
+
+    setTimeout(()=>{
+
+        const inputsMenu = document.querySelectorAll("#menuOpcoes input");
+
+inputsMenu.forEach(input=>{
+
+    input.addEventListener("keypress",function(e){
+
+        if(e.key === "Enter"){
+
+            abrirTelaFuncional();
+
+        }
+
+    });
+
+});
+    },100);
+
+}
+
+function abrirTelaFuncional(){
+
+    const linha1 =
+    document.getElementById("linha1").value.toUpperCase();
+
+    const linha2 =
+    document.getElementById("linha2").value.toUpperCase();
+
+    if(linha1 === "X"){
+
+        abrirTelaAnalitica();
+
+    }
+
+    else if(linha2 === "X"){
+
+        abrirTelaEventos();
+
+    }
+
+    else{
+
+        alert("OPÇÃO INVALIDA");
+
+    }
+
+}
+
+function abrirTelaAnalitica(){
+
+    const servidor =
+    JSON.parse(
+        localStorage.getItem("servidorSelecionado")
+    );
+
+    container.innerHTML = `
+
+<div style="
+margin-top:10px;
+margin-left:120px;
+font-size:12px;
+line-height:13px;
+white-space:pre;
+font-family:'Courier New', monospace;
+">
+
+TPAESH0              SECRETARIA DA EDUCACAO - CADASTRO FUNCIONAL              21/05/26
+07.5.0               CONSULTA FUNCIONAL - R.G. - ANALITICA                    18:16:03
+
+
+R.G.: ${campoRG.value} - ${servidor.nome}
+DI: ${servidor.di}                    ATIVO                         INCLUSAO: 24/01/2006
+                                                       ULT.ALT.: 09/12/2025
+FAIXA/NIVEL: 3 - ${servidor.faixa}   CAMPO ATUACAO: ${servidor.campo}
+CARGO: 6407  -  ${servidor.cargo}    
+CONTRATO                                             CONTRATO CTD
+                              
+DT. POSSE: ${servidor.dtPosse}               UA CLASSIF.: 81115 - EE NILTON ROBERT PROSPERO PROF
+EXERCICIO: ${servidor.exercicio}                        DE: 11 - TAQUARITINGA
+                                            MUN: 375 - ${servidor.municipio}
+
+
+                               BANCO: ${servidor.banco}
+ATS: 05   31/10/2018          AGENCIA: ${servidor.agencia}
+SEXTA PARTE 01/11/2013               TIPO:          CONTA: ${servidor.conta}
+
+</div>
+
+<div class="footer-text">
+
+&lt;ENTER&gt; CONTINUAR
+&nbsp;&nbsp;
+
+&lt;CLEAR&gt; RETORNAR
+&nbsp;&nbsp;
+
+&lt;PF12&gt; ENCERRAR
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+OPCAO
+
+<input
+type="text"
+style="
+width:50px;
+height:22px;
+border:2px solid #333;
+margin-left:10px;
+"
+>
+
+</div>
+
+<div class="buttons">
+
+<button onclick="voltarMenuFuncional()">
+Continuar
+</button>
+
+<button onclick="history.back()">
+Menu Principal
+</button>
+
+<button>
+Retornar
+</button>
+
+<button>
+Voltar (F8)
+</button>
+
+<button onclick="window.location.href='index.html'">
+Encerrar
+</button>
+
+</div>
+
+`;
+
+}
+
+function abrirTelaEventos(){
+
+    const servidor =
+    JSON.parse(
+        localStorage.getItem("servidorSelecionado")
+    );
+
+    container.innerHTML = `
+
+<div style="
+margin-top:10px;
+margin-left:80px;
+font-size:12px;
+line-height:13px;
+white-space:pre;
+font-family:'Courier New', monospace;
+">
+
+TPAESI0         SECRETARIA DA EDUCACAO - CADASTRO FUNCIONAL         22/05/26
+07.5.0          CONSULTA EVENTOS - R.G. - SINTETICA                 11:25:57
+
+R.G. : ${campoRG.value} - ${servidor.nome}
+
+DI   EVENTO                                         OCORRENCIAS
+--------------------------------------------------------------
+<input
+type="text"
+id=""
+autocomplete="off"
+maxlength="1"
+value=""
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+   >   AD - ADIDO                                          1
+<input
+type="text"
+id=""
+autocomplete="off"
+maxlength="1"
+value=""
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+   >   CF - CARGO/FUNCAO(FORMA-PROV,DESIGN,CESSACAO)       3
+<input
+type="text"
+id=""
+autocomplete="off"
+maxlength="1"
+value=""
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+   >   EQ - ENQUADRAMENTO                                  4
+<input
+type="text"
+id=""
+autocomplete="off"
+maxlength="1"
+value=""
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+   >   EV - EVOLUCAO FUNCIONAL                             4
+<input
+type="text"
+id=""
+autocomplete="off"
+maxlength="1"
+value=""
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+   >   LI - LICENCAS                                      12
+<input
+type="text"
+id=""
+autocomplete="off"
+maxlength="1"
+value=""
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+   >   PM - PROMOCAO - QM / QAE                            1
+<input
+type="text"
+id=""
+autocomplete="off"
+maxlength="1"
+value=""
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+   >   PR - PROGRESSAO                                     1
+<input
+type="text"
+id=""
+autocomplete="off"
+maxlength="1"
+value=""
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+   >   QU - QUINQUENIO                                     5
+<input
+type="text"
+id="linhaRT"
+autocomplete="off"
+maxlength="1"
+value=""
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+   >   RT - REMOCAO/TRANSFERENCIA                          2
+<input
+type="text"
+id=""
+autocomplete="off"
+maxlength="1"
+value=""
+style="
+width:18px;
+height:18px;
+text-align:center;
+font-family:Courier New;
+font-size:14px;
+"
+   >   SP - SEXTA PARTE                                    1
+
+
+      MARQUE COM UM 'X' NA FRENTE DA(S) LINHA(S) DESEJADA(S)
+
+
+PAG. 1  DE  1                EXIBIR PAG.
+
+
+</div>
+
+<div class="footer-text">
+
+&lt;ENTER&gt; CONTINUAR
+&nbsp;&nbsp;
+
+&lt;CLEAR&gt; RETORNAR
+&nbsp;&nbsp;
+
+&lt;PF12&gt; ENCERRAR
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+OPCAO
+
+</div>
+
+<div class="buttons">
+
+<button onclick="validarRT()">
+Continuar
+</button>
+
+<button onclick="history.back()">
+Menu Principal
+</button>
+
+<button>
+Retornar
+</button>
+
+<button>
+Voltar (F8)
+</button>
+
+<button onclick="window.location.href='index.html'">
+Encerrar
+</button>
+
+</div>
+
+`;
+
+setTimeout(() => {
+
+    const linhaRT =
+    document.getElementById("linhaRT");
+
+    linhaRT.focus();
+
+}, 100);
+
+}
+
+function validarRT(){
+
+    const linhaRT =
+    document.getElementById("linhaRT");
+
+    const valor =
+    linhaRT.value.trim().toUpperCase();
+
+    if(valor === "X"){
+
+        abrirTelaRT();
+
+    }else{
+
+        alert("MARQUE UM X NA LINHA RT");
+
+    }
+
+}
+
+
+/* =====================================
+   PROXIMA TELA
+===================================== */
+
+function voltarMenuFuncional(){
+
+    const servidor =
+    JSON.parse(
+        localStorage.getItem("servidorSelecionado")
+    );
+
+    container.innerHTML = `
+
+<div style="
+margin-top:10px;
+margin-left:120px;
+font-size:12px;
+line-height:13px;
+white-space:pre;
+font-family:'Courier New', monospace;
+">
+
+TPAESQ4              SECRETARIA DA EDUCACAO - CADASTRO FUNCIONAL              22/05/26
+07.5.0               CONSULTA EVENTOS - R.G. - ANALITICA                      09:29:54
+
+
+R.G.: ${campoRG.value} - ${servidor.nome}
+
+FAIXA/NIVEL: 02
+DI : 1        CF - CARGO/FUNCAO(FORMA-PROV,DESIGN,CESSACAO,ETC.)
+
+CONTRATO                                             CONTRATO CTD
+
+                         CATEG.              +---POSICIONE CURSOR----+
+CARGO: 5837 - ${servidor.cargo}
+UA: ${servidor.ua} - ${servidor.diretoria}   <input
+DE: 100                                      type="text"
+MUNICIPIO: ${servidor.municipio}             id="opcaoFuncional"
+                                             maxlength="1"
+                                             style="
+                                             width:18px;
+                                             height:18px;
+                                             text-align:center;
+                                             font-family:Courier New;
+                                             font-size:14px;
+                                             "
+                                             >    01 - FUNCIONAL
+                                             02 - EVENTOS
+                                             03 - PESSOAL
+                                             04 - CONV FAZENDA
+                                             05 - HISTORICO
+
+                                             +------------------------+
+
+</div>
+
+<div class="footer-text">
+
+&lt;ENTER&gt; CONTINUAR
+&nbsp;&nbsp;
+
+&lt;CLEAR&gt; RETORNAR
+&nbsp;&nbsp;
+
+&lt;PF12&gt; ENCERRAR
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+OPCAO
+
+</div>
+
+<div class="buttons">
+
+<button onclick="abrirTelaAnalitica()">
+Continuar
+</button>
+
+<button onclick="history.back()">
+Menu Principal
+</button>
+
+<button>
+Retornar
+</button>
+
+<button>
+Voltar (F8)
+</button>
+
+<button onclick="window.location.href='index.html'">
+Encerrar
+</button>
+
+</div>
+
+`;
+
+    setTimeout(()=>{
+
+        document
+        .getElementById("opcaoFuncional")
+        .focus();
+
+    },100);
+
+}
+
+function abrirProximaTela(){
+
+    const servidor =
+    JSON.parse(
+        localStorage.getItem("servidorSelecionado")
+    );
+
+    container.innerHTML = `
+
+<div style="
+margin-top:20px;
+font-size:16px;
+line-height:26px;
+white-space:pre;
+font-family:Courier New;
+">
+
+TPAESH0                 SECRETARIA DA EDUCACAO - CADASTRO FUNCIONAL                     21/05/26
+07.5.0                  CONSULTA FUNCIONAL - R.G. - ANALITICA                           18:56:48
+
+
+R.G.: ${campoRG.value} - ${servidor.nome}
+
+DI: ${servidor.di}                         ATIVO                          INCLUSAO: 19/01/2026
+
+FAIXA/NIVEL: 02 - ${servidor.faixa}                                    ULT.ALT.: 30/01/2026
+
+CARGO: 5837 - ${servidor.cargo}
+
+COMISSAO
+
+
+DT. POSSE: ${servidor.dtPosse}     UA CLASSIF.: 397
+
+EXERCICIO: ${servidor.exercicio}               DE: 1
+
+                                         MUN: 1
+
+
+
+                              BANCO: ${servidor.banco}
+
+                            AGENCIA: ${servidor.agencia}
+
+                                      CONTA: ${servidor.conta}
+
+</div>
+
+<div class="footer-text">
+
+&lt;ENTER&gt; CONTINUAR
+&nbsp;&nbsp;
+
+&lt;CLEAR&gt; RETORNAR
+&nbsp;&nbsp;
+
+&lt;PF12&gt; ENCERRAR
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+OPCAO
+
+<input
+type="text"
+style="
+width:50px;
+height:22px;
+border:2px solid #333;
+margin-left:10px;
+"
+>
+
+</div>
+
+<div class="buttons">
+
+<button onclick="mostrarMenu()">
+Continuar
+</button>
+
+<button onclick="history.back()">
+Menu Principal
+</button>
+
+<button>
+Retornar
+</button>
+
+<button>
+Voltar (F8)
+</button>
+
+<button onclick="window.location.href='index.html'">
+Encerrar
+</button>
+
+</div>
+
+`;
+
+}
+
+/* ENTER */
+
+/* =====================================
+   SALVAR EVENTO RT
+===================================== */
+
+function salvarEventoRT(){
+
+    const servidor =
+    JSON.parse(
+        localStorage.getItem("servidorSelecionado")
+    );
+
+    let eventosRT =
+    JSON.parse(
+        localStorage.getItem("eventosRT")
+    ) || [];
+
+    /* DATA DE HOJE */
+
+    const hoje =
+    new Date().toLocaleDateString("pt-BR");
+
+    /* VERIFICA DUPLICADO */
+
+    const jaExiste =
+    eventosRT.some(evento =>
+
+        evento.nome === servidor.nome &&
+        evento.data === hoje
+
+    );
+
+    if(jaExiste){
+
+        return;
+
+    }
+
+    /* NOVO EVENTO */
+
+    const novoEvento = {
+
+        nome: servidor.nome,
+
+        motivo: "MUDANCA SEDE CONTR. FREQ.",
+
+        ua: servidor.ua,
+
+        data: hoje
+
+    };
+
+    eventosRT.push(novoEvento);
+
+    localStorage.setItem(
+        "eventosRT",
+        JSON.stringify(eventosRT)
+    );
+
+}
+
+campoRG.addEventListener("keypress", function(e){
+
+    if(e.key === "Enter"){
+
+        consultarRG();
+
+    }
+
+});
+
+function abrirTelaRTDetalhe(){
+
+    const servidor =
+    JSON.parse(localStorage.getItem("servidorSelecionado"));
+
+    /* BUSCA EVENTOS RT DO SERVIDOR NO STORAGE */
+    const eventosRT =
+    JSON.parse(localStorage.getItem("eventosRT")) || [];
+
+    const eventos = eventosRT.filter(
+        e => e.rg === campoRG.value.trim()
+    );
+
+    const agora = new Date();
+    const dataHoje = agora.toLocaleDateString("pt-BR");
+    const horaAgora = agora.toLocaleTimeString("pt-BR");
+
+    /* MONTA BLOCO DE CADA EVENTO */
+    let blocoEventos = "";
+
+    if(eventos.length === 0){
+
+        blocoEventos = `
+  (NENHUMA MOVIMENTACAO REGISTRADA)
+`;
+
+    } else {
+
+        eventos.forEach(function(ev, i){
+
+            blocoEventos += `
+${i + 1}   MUDANCA DE SEDE CONTR. FREQ.                VIGENCIA: ${ev.data}
+                                                        ATE:
+            ----------- DE -----------------  -------------- PARA ---------------
+UA: ${ev.uaOrigem.padEnd(6)} ${(ev.directoriaOrigem || "").padEnd(28)}         ${ev.uaDestino.padEnd(6)} ${(ev.nomeUADestino || "").padEnd(28)}
+DE: ${(ev.municipioOrigem || "").padEnd(34)}                ${(ev.municipioDestino || "").padEnd(28)}
+MUN:${(ev.municipioOrigem || "").padEnd(34)}                ${(ev.municipioDestino || "")}
+
+FUNCAO ${ev.cargo}
+                                              F/N:   01 - II
+`;
+
+        });
+
+    }
+
+    container.innerHTML = `
+
+<div style="
+margin-top:10px;
+margin-left:40px;
+font-size:12px;
+line-height:15px;
+white-space:pre;
+font-family:'Courier New', monospace;
+width:1000px;
+">
+TPAESQ3         SECRETARIA DA EDUCACAO - CADASTRO FUNCIONAL         ${dataHoje}
+07.5.0          CONSULTA EVENTOS - R.G. - ANALITICA                 ${horaAgora}
+
+
+R.G. : ${campoRG.value}  -   ${servidor.nome}
+                                                      INCLUSAO: 11/02/2004
+DI : 1        RT - REMOCAO/TRANSFERENCIA
+${blocoEventos}
+</div>
+
+<div class="footer-text">
+
+&lt;ENTER&gt; CONTINUAR
+&nbsp;&nbsp;
+
+&lt;CLEAR&gt; RETORNAR
+&nbsp;&nbsp;
+
+&lt;PF12&gt; ENCERRAR
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+OPCAO
+
+<input
+type="text"
+style="
+width:50px;
+height:22px;
+border:2px solid #333;
+margin-left:10px;
+"
+>
+
+</div>
+
+<div class="buttons">
+
+<button onclick="abrirTelaEventos()">
+Continuar
+</button>
+
+<button onclick="history.back()">
+Menu Principal
+</button>
+
+<button>
+Retornar (Clear)
+</button>
+
+<button>
+Voltar (F8)
+</button>
+
+<button onclick="window.location.href='index.html'">
+Encerrar
+</button>
+
+</div>
+
+`;
+
+}
+
+/* =========================
+   TELA RT - LISTA
+========================= */
+
+function abrirTelaRT(){
+
+    const servidor =
+    JSON.parse(localStorage.getItem("servidorSelecionado"));
+
+    /* BUSCA EVENTOS DO RG */
+    const eventosRT =
+    JSON.parse(localStorage.getItem("eventosRT")) || [];
+
+    const eventos = eventosRT.filter(
+        e => String(e.rg) === String(campoRG.value.trim())
+    );
+
+    const agora    = new Date();
+    const dataHoje = agora.toLocaleDateString("pt-BR");
+    const hora     = agora.toLocaleTimeString("pt-BR");
+
+    /* MONTA LINHAS */
+    let linhas = "";
+
+    if(eventos.length === 0){
+        linhas = "\n  (NENHUMA MOVIMENTACAO REGISTRADA)\n";
+    } else {
+
+        eventos.forEach(function(ev, i){
+
+    const proxEv = eventos[i + 1];
+    const ateStr = proxEv ? proxEv.data : "";
+
+    linhas += `
+<div class="linha-rt">
+    <input
+        type="text"
+        class="input-si-rt"
+        data-index="${i}"
+        maxlength="1"
+        autocomplete="off"
+    >
+
+    <span class="texto-rt">
+    MUDANCA DE SEDE CONTR. FREQ.       ${String(ev.uaDestino || "").padEnd(6)}  ${ev.data}   ${ateStr}
+    </span>
+</div>
+`;
+
+});
+
+    }
+
+    container.innerHTML = `
+
+<div style="
+margin-top:10px;
+margin-left:60px;
+font-size:12px;
+line-height:14px;
+white-space:pre;
+font-family:'Courier New', monospace;
+width:960px;
+">
+TPAESJ0         SECRETARIA DA EDUCACAO - CADASTRO FUNCIONAL         ${dataHoje}
+07.5.0          CONSULTA EVENTOS - R.G. - SINTETICA                 ${hora}
+
+R.G. : ${campoRG.value}-  ${servidor.nome}
+
+                    RT - REMOCAO/TRANSFERENCIA
+ SI    MOTIVO                              U.A   A PARTIR DE      ATE
+ --  -----------------------------------  -----  -----------   ---------
+${linhas}
+      MARQUE COM UM 'X' NA FRENTE DA LINHA DESEJADA
+
+PAG. 1  DE  1                EXIBIR PAG.
+</div>
+
+<div class="footer-text">
+
+&lt;ENTER&gt; CONTINUAR
+&nbsp;&nbsp;
+&lt;CLEAR&gt; RETORNAR
+&nbsp;&nbsp;
+&lt;PF12&gt; ENCERRAR
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+OPCAO
+
+</div>
+
+<div class="buttons">
+
+<button onclick="validarLinhaRT()">Continuar</button>
+<button onclick="history.back()">Menu Principal</button>
+<button>Retornar (Clear)</button>
+<button>Voltar (F8)</button>
+<button onclick="window.location.href='index.html'">Encerrar</button>
+
+</div>
+
+`;
+
+    /* FOCA NO PRIMEIRO INPUT */
+    setTimeout(()=>{
+        const primeiro =
+        document.querySelector(".input-si-rt");
+        if(primeiro) primeiro.focus();
+    }, 100);
+
+    /* ENTER EM QUALQUER INPUT DISPARA CONTINUAR */
+    setTimeout(()=>{
+        document.querySelectorAll(".input-si-rt")
+        .forEach(input => {
+            input.addEventListener("keypress", function(e){
+                if(e.key === "Enter") validarLinhaRT();
+            });
+        });
+    }, 150);
+
+}
+
+/* =========================
+   VALIDAR X
+========================= */
+
+function validarLinhaRT(){
+
+    const inputs =
+    document.querySelectorAll(".input-si-rt");
+
+    let indexSelecionado = -1;
+
+    inputs.forEach(input => {
+        if(input.value.trim().toUpperCase() === "X"){
+            indexSelecionado =
+            parseInt(input.getAttribute("data-index"));
+        }
+    });
+
+    if(indexSelecionado === -1){
+        alert("MARQUE UM X NA FRENTE DA LINHA DESEJADA");
+        return;
+    }
+
+    abrirTelaRTDetalhe(indexSelecionado);
+
+}
+
+/* =========================
+   TELA RT - DETALHADO
+========================= */
+
+function abrirTelaRTDetalhe(indexEvento){
+
+    const servidor =
+    JSON.parse(localStorage.getItem("servidorSelecionado"));
+
+    const eventosRT =
+    JSON.parse(localStorage.getItem("eventosRT")) || [];
+
+    /* FILTRA SO OS DESTE RG */
+    const eventos = eventosRT.filter(
+        e => String(e.rg) === String(campoRG.value.trim())
+    );
+
+    /* PEGA O EVENTO SELECIONADO */
+    const ev = eventos[indexEvento];
+
+    if(!ev){
+        alert("EVENTO NAO ENCONTRADO");
+        return;
+    }
+
+    /* ATE = data do proximo, ou vazio */
+    const proxEv  = eventos[indexEvento + 1];
+    const ateStr  = proxEv ? proxEv.data : "";
+
+    const agora    = new Date();
+    const dataHoje = agora.toLocaleDateString("pt-BR");
+    const hora     = agora.toLocaleTimeString("pt-BR");
+
+    container.innerHTML = `
+
+<div style="
+margin-top:10px;
+margin-left:60px;
+font-size:12px;
+line-height:15px;
+white-space:pre;
+font-family:'Courier New', monospace;
+width:960px;
+">
+TPAESQ3         SECRETARIA DA EDUCACAO - CADASTRO FUNCIONAL         ${dataHoje}
+07.5.0          CONSULTA EVENTOS - R.G. - ANALITICA                 ${hora}
+
+
+R.G. : ${campoRG.value}  -  ${servidor.nome}
+                                                     INCLUSAO: 11/02/2004
+DI : 1        RT - REMOCAO/TRANSFERENCIA
+
+
+1   MUDANCA DE SEDE CONTR. FREQ.                         VIGENCIA: ${ev.data}
+                                                               ATE: ${ateStr}
+    ----------- DE ------------------  -------------- PARA ---------------
+UA: ${String(ev.uaOrigem||"").padEnd(6)} ${String(ev.directoriaOrigem||"").padEnd(32)} ${String(ev.uaDestino||"").padEnd(6)} ${String(ev.nomeUADestino||ev.uaDestino||"")}
+DE: 02  ${String(ev.municipioOrigem||"").padEnd(28)}          02  ${ev.municipioDestino||""}
+MUN: ${String(ev.municipioOrigem||"").padEnd(28)}              ${ev.municipioDestino||""}
+
+FUNCAO ${ev.cargo||""}
+                                                  F/N:   01 - II
+
+
+</div>
+
+<div class="footer-text">
+
+&lt;ENTER&gt; CONTINUAR
+&nbsp;&nbsp;
+&lt;CLEAR&gt; RETORNAR
+&nbsp;&nbsp;
+&lt;PF12&gt; ENCERRAR
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+OPCAO
+
+<input type="text" style="width:50px;height:22px;border:2px solid #333;margin-left:10px;">
+
+</div>
+
+<div class="buttons">
+
+<button onclick="abrirTelaRT()">Continuar</button>
+<button onclick="history.back()">Menu Principal</button>
+<button>Retornar (Clear)</button>
+<button>Voltar (F8)</button>
+<button onclick="window.location.href='index.html'">Encerrar</button>
+
+</div>
+
+`;
+
+}
+
+</script>
+
+</body>
+</html>

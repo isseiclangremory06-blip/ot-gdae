@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exclusao UA</title>
+<style>
+*{ margin:0; padding:0; box-sizing:border-box; font-family:"Courier New",monospace; }
+body{ background:#efefef; font-size:12px; }
+.top-system{ width:100%; background:#e5e5e5; border-bottom:1px solid #bdbdbd; padding:4px 0; }
+.top-container{ width:980px; margin:auto; display:flex; justify-content:space-between; align-items:center; }
+.top-links{ display:flex; gap:10px; }
+.top-links a{ text-decoration:none; color:#333; font-size:12px; }
+.top-right{ display:flex; gap:3px; align-items:center; }
+.top-right select{ height:20px; }
+.top-right button{ height:20px; width:25px; }
+.header{ width:980px; margin:15px auto 0; display:flex; justify-content:space-between; }
+.logo-text h3{ color:red; font-size:14px; font-family:Arial; }
+.logo-text h1{ font-size:18px; font-family:Arial; }
+.logo-right{ font-size:9px; text-align:right; font-family:Arial; }
+.black-line{ width:980px; height:3px; background:black; margin:12px auto; }
+.container{ width:980px; margin:auto; }
+.pre{ white-space:pre; line-height:16px; font-size:12px; font-family:"Courier New",monospace; }
+input{ border:1px solid #000; height:18px; font-size:12px; padding-left:2px; background:#fff; }
+.footer-text{ margin-top:30px; text-align:center; font-size:12px; }
+.buttons{ margin-top:10px; display:flex; justify-content:center; gap:40px; }
+.buttons button{ width:130px; height:26px; background:#9fb2dc; border:2px solid #333; cursor:pointer; font-weight:bold; font-size:12px; }
+.buttons button:hover{ background:#7e98d1; }
+#mensagem{ margin-top:20px; font-weight:bold; font-size:13px; }
+</style>
+</head>
+<body>
+
+<div class="top-system">
+  <div class="top-container">
+    <div class="top-links">
+      <a href="#">Portal do Governo</a>
+      <a href="#">Cidadão.SP</a>
+      <a href="#">Investimentos.SP</a>
+    </div>
+    <div class="top-right">
+      <select><option>Destaques:</option></select>
+      <button>OK</button>
+    </div>
+  </div>
+</div>
+
+<div class="header">
+  <div class="logo-text">
+    <h3>Governo do Estado de São Paulo</h3>
+    <h1>Secretaria da Educação</h1>
+  </div>
+  <div class="logo-right">
+    GOVERNO DO ESTADO DE SÃO PAULO<br>Secretaria da Educação
+  </div>
+</div>
+
+<div class="black-line"></div>
+
+<div class="container">
+
+  <div style="display:flex;justify-content:space-between;margin-bottom:20px;line-height:18px;">
+    <div>MPAEF1A<br>04.1.7</div>
+    <div style="text-align:center;">
+      SECR EDUCACAO - CADASTRO FUNCIONAL<br>
+      EXCLUSAO DA ULTIMA ALTERACAO DE U.A.
+    </div>
+    <div id="dataHora" style="text-align:right;white-space:pre;"></div>
+  </div>
+
+  <div class="pre">
+RG: <input type="text" id="campoRG" style="width:140px;">
+  </div>
+
+  <div id="areaEvento" class="pre" style="margin-top:20px;"></div>
+
+  <div id="mensagem"></div>
+
+  <div class="footer-text">
+    TECLE ENTER PARA CONTINUAR, CLEAR PARA RETORNAR OU PF12 PARA TERMINAR
+  </div>
+
+  <div class="buttons">
+    <button id="btnContinuar">Continuar</button>
+    <button onclick="history.back()">Menu Principal</button>
+    <button onclick="limparTela()">Retornar (Clear)</button>
+    <button>Voltar (F8)</button>
+    <button onclick="window.location.href='index.html'">Encerrar</button>
+  </div>
+
+</div>
+
+<script>
+
+/* DATA/HORA NO CABECALHO */
+(function(){
+    const agora = new Date();
+    const d = agora.toLocaleDateString("pt-BR");
+    const h = agora.toLocaleTimeString("pt-BR");
+    document.getElementById("dataHora").textContent = d + "\n" + h;
+})();
+
+let eventoEncontrado   = false;
+let indexGlobalEvento  = -1;
+
+/* ENTER NO CAMPO RG */
+document.getElementById("campoRG")
+    .addEventListener("keypress", function(e){
+        if(e.key === "Enter") buscarUltimoEvento();
+    });
+
+/* BOTAO CONTINUAR */
+document.getElementById("btnContinuar")
+    .addEventListener("click", buscarUltimoEvento);
+
+function buscarUltimoEvento(){
+
+    const rg = document.getElementById("campoRG").value.trim();
+    const msg = document.getElementById("mensagem");
+    const areaEvento = document.getElementById("areaEvento");
+
+    msg.innerHTML        = "";
+    areaEvento.innerHTML = "";
+    eventoEncontrado     = false;
+    indexGlobalEvento    = -1;
+
+    if(rg === ""){
+        msg.style.color = "red";
+        msg.innerHTML   = "PAE001 - INFORME O RG";
+        return;
+    }
+
+    const eventosRT = JSON.parse(localStorage.getItem("eventosRT")) || [];
+
+    /* BUSCA TODOS OS EVENTOS DESTE RG E GUARDA O INDICE GLOBAL */
+    const eventosDoRG = eventosRT
+        .map((ev, i) => ({ ev, i }))
+        .filter(obj => String(obj.ev.rg) === String(rg));
+
+    if(eventosDoRG.length === 0){
+        msg.style.color = "red";
+        msg.innerHTML   = "PAE010 - NENHUMA ALTERACAO ENCONTRADA PARA ESTE RG";
+        return;
+    }
+
+    /* PEGA O ULTIMO EVENTO */
+    const ultimo          = eventosDoRG[eventosDoRG.length - 1];
+    const ev              = ultimo.ev;
+    indexGlobalEvento     = ultimo.i;
+    eventoEncontrado      = true;
+
+    areaEvento.innerHTML = `
+R.G. : ${rg}  -  ${ev.nome}
+                                                     INCLUSAO: ${ev.dataRegistro || ev.data}
+DI : 1        RT - REMOCAO/TRANSFERENCIA
+
+
+1   MUDANCA DE SEDE CONTR. FREQ.                         VIGENCIA: ${ev.data}
+                                                               ATE:
+    ----------- DE ------------------  -------------- PARA ---------------
+UA: ${String(ev.uaOrigem||"").padEnd(6)} ${String(ev.directoriaOrigem||"").padEnd(30)} ${String(ev.uaDestino||"").padEnd(6)} ${String(ev.nomeUADestino||ev.uaDestino||"")}
+DE: 02  ${String(ev.municipioOrigem||"").padEnd(26)}          02  ${ev.municipioDestino||""}
+MUN: ${String(ev.municipioOrigem||"").padEnd(27)}              ${ev.municipioDestino||""}
+
+FUNCAO ${ev.cargo||""}
+                                                  F/N:   01 - II
+
+
+DESEJA EXCLUIR ESTE REGISTRO?
+`;
+
+    /* MUDA O BOTAO PARA CONFIRMAR EXCLUSAO */
+    const btn = document.getElementById("btnContinuar");
+    btn.textContent       = "Confirmar Exclusao";
+    btn.style.background  = "#e08080";
+    btn.removeEventListener("click", buscarUltimoEvento);
+    btn.onclick           = confirmarExclusao;
+}
+
+function confirmarExclusao(){
+
+    if(!eventoEncontrado || indexGlobalEvento === -1) return;
+
+    let eventosRT = JSON.parse(localStorage.getItem("eventosRT")) || [];
+
+    /* REMOVE O EVENTO */
+    eventosRT.splice(indexGlobalEvento, 1);
+    localStorage.setItem("eventosRT", JSON.stringify(eventosRT));
+
+    const msg            = document.getElementById("mensagem");
+    msg.style.color      = "green";
+    msg.innerHTML        = "EXCLUSAO EFETUADA COM SUCESSO";
+
+    document.getElementById("areaEvento").innerHTML = "";
+    document.getElementById("campoRG").value        = "";
+
+    /* RESETA O BOTAO */
+    const btn            = document.getElementById("btnContinuar");
+    btn.textContent      = "Continuar";
+    btn.style.background = "#9fb2dc";
+    btn.onclick          = buscarUltimoEvento;
+
+    eventoEncontrado  = false;
+    indexGlobalEvento = -1;
+}
+
+function limparTela(){
+    document.getElementById("campoRG").value         = "";
+    document.getElementById("areaEvento").innerHTML  = "";
+    document.getElementById("mensagem").innerHTML    = "";
+
+    const btn            = document.getElementById("btnContinuar");
+    btn.textContent      = "Continuar";
+    btn.style.background = "#9fb2dc";
+    btn.onclick          = buscarUltimoEvento;
+
+    eventoEncontrado  = false;
+    indexGlobalEvento = -1;
+}
+
+</script>
+</body>
+</html>

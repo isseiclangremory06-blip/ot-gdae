@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Resultado</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Courier New", monospace;
+}
+
+body{
+    background:#efefef;
+    font-size:12px;
+    color:#000;
+}
+
+/* TOPO */
+
+.top-system{
+    width:100%;
+    border-bottom:1px solid #999;
+    background:#ececec;
+    height:22px;
+}
+
+.top-container{
+    width:720px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:22px;
+}
+
+.top-links{
+    display:flex;
+    gap:10px;
+}
+
+.top-links a{
+    text-decoration:none;
+    color:#333;
+    font-size:11px;
+}
+
+.top-right{
+    display:flex;
+    align-items:center;
+    gap:3px;
+}
+
+.top-right select{
+    height:18px;
+    width:150px;
+    font-size:11px;
+}
+
+.top-right button{
+    height:18px;
+    width:22px;
+    font-size:10px;
+}
+
+/* HEADER */
+
+.header{
+    width:720px;
+    margin:8px auto 0;
+    display:flex;
+    justify-content:space-between;
+}
+
+.logo-text h3{
+    color:red;
+    font-size:13px;
+    font-family:Arial;
+}
+
+.logo-text h1{
+    font-size:17px;
+    font-family:Arial;
+    font-weight:bold;
+}
+
+.logo-right{
+    text-align:right;
+    font-size:8px;
+    font-family:Arial;
+}
+
+/* LINHA */
+
+.black-line{
+    width:720px;
+    height:3px;
+    background:#000;
+    margin:8px auto 10px;
+}
+
+/* CONTAINER */
+
+.container{
+    width:720px;
+    margin:auto;
+}
+
+/* TOPO SISTEMA */
+
+.info-top{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+    line-height:16px;
+}
+
+/* CONTEUDO */
+
+.pre{
+    white-space:pre;
+    line-height:16px;
+    font-size:12px;
+}
+
+/* INPUTS */
+
+input{
+    border:1px solid #000;
+    height:18px;
+    font-size:12px;
+    padding-left:2px;
+    background:#fff;
+}
+
+.input-pequeno{
+    width:55px;
+}
+
+.input-data{
+    width:95px;
+}
+
+/* BOTÕES */
+
+.buttons{
+    margin-top:18px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.buttons button{
+    width:105px;
+    height:24px;
+    border:2px outset #d8d8d8;
+    background:#b7c8ea;
+    font-size:12px;
+    cursor:pointer;
+}
+
+.buttons button:hover{
+    background:#9fb5e2;
+}
+
+/* RODAPE */
+
+.footer-text{
+    margin-top:22px;
+    text-align:center;
+    font-size:12px;
+}
+
+/* MENSAGENS */
+
+#mensagemSistema,
+#mensagemErro{
+    margin-top:15px;
+    font-weight:bold;
+    font-size:12px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- TOPO -->
+
+<div class="top-system">
+
+    <div class="top-container">
+
+        <div class="top-links">
+
+            <a href="#">
+                Portal do Governo
+            </a>
+
+            <a href="#">
+                Cidadão.SP
+            </a>
+
+            <a href="#">
+                Investimentos.SP
+            </a>
+
+        </div>
+
+        <div class="top-right">
+
+            <select>
+                <option>
+                    Destaques:
+                </option>
+            </select>
+
+            <button>
+                OK
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- HEADER -->
+
+<div class="header" style="width:980px;margin:auto;">
+
+    <div class="logo-text">
+
+        <h3>
+            Governo do Estado de São Paulo
+        </h3>
+
+        <h1>
+            Secretaria da Educação
+        </h1>
+
+    </div>
+
+    <div class="logo-right">
+
+        GOVERNO DO ESTADO DE SÃO PAULO
+        <br>
+
+        Secretaria da Educação
+
+    </div>
+
+</div>
+
+<!-- LINHA -->
+
+<div class="black-line"></div>
+
+<!-- CONTAINER -->
+
+<div class="container">
+
+<div style="text-align:right;margin-bottom:10px;">
+    Tempo: 15:33 min
+</div>
+
+    <div class="info-top">
+
+        <div class="left">
+
+            MPAEH0A
+            <br>
+
+            04.1.1
+
+        </div>
+
+        <div class="center">
+
+            SECR EDUCACAO - CADASTRO FUNCIONAL
+            <br>
+
+            MUDANCA DE SEDE DE CONTROLE FREQUENCIA
+
+        </div>
+
+        <div class="right">
+
+            21/05/26
+            <br>
+
+            11.33.05
+
+        </div>
+
+    </div>
+
+    <!-- RESULTADO -->
+
+    <div class="pre" id="resultado"></div>
+
+    <div id="listaRT" class="pre"></div>
+
+    <!-- TEXTO -->
+
+    <div id="mensagemSistema"
+style="
+margin-top:20px;
+font-weight:bold;
+">
+</div>
+
+<div id="mensagemSistema"></div>
+
+    <div class="footer-text">
+
+TECLE ENTER PARA CONTINUAR,
+CLEAR PARA RETORNAR OU PF12 PARA TERMINAR
+
+</div>
+
+    <!-- BOTÕES -->
+
+    <div class="buttons">
+
+        <button id="btnContinuar">
+            Continuar
+        </button>
+
+        <button onclick="history.back()">
+            Menu Principal
+        </button>
+
+        <button>
+            Retornar (Clear)
+        </button>
+
+        <button>
+            Voltar (F8)
+        </button>
+
+        <button onclick="window.location.href='index.html'">
+            Encerrar
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+/* =========================
+   PEGAR RG
+========================= */
+
+const rg =
+localStorage.getItem("rgDigitado");
+
+/* =========================
+   BASE DE DADOS
+========================= */
+
+const servidores = {
+
+/* =========================================================
+   30 REGISTROS - COMISSAO
+========================================================= */
+
+"100000000001":{
+tipo:"COMISSAO",
+nome:"EFRAIM SALVIANO MARCELINO SANTOS",
+cargo:"ASSISTENTE TECNICO",
+rg:"01-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"39734",
+diretoria:"DIRETORIA DE ENSINO CENTRO",
+municipio:"SAO PAULO"
+},
+
+"100000000002":{
+tipo:"COMISSAO",
+nome:"MARCOS ANTONIO SILVA",
+cargo:"DIRETOR TECNICO",
+rg:"02-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"45872",
+diretoria:"DIRETORIA DE ENSINO NORTE",
+municipio:"GUARULHOS"
+},
+
+"100000000003":{
+tipo:"COMISSAO",
+nome:"CARLA REGINA SOUZA",
+cargo:"ASSISTENTE TECNICO",
+rg:"03-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"56874",
+diretoria:"DIRETORIA DE ENSINO LESTE",
+municipio:"SUZANO"
+},
+
+"100000000004":{
+tipo:"COMISSAO",
+nome:"RICARDO ALMEIDA LIMA",
+cargo:"SUPERVISOR TECNICO",
+rg:"04-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"98563",
+diretoria:"DIRETORIA DE ENSINO OESTE",
+municipio:"OSASCO"
+},
+
+"100000000005":{
+tipo:"COMISSAO",
+nome:"PATRICIA FERNANDES",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"05-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"78451",
+diretoria:"DIRETORIA DE ENSINO CAMPINAS",
+municipio:"CAMPINAS"
+},
+
+"100000000006":{
+tipo:"COMISSAO",
+nome:"RENATO BARBOSA COSTA",
+cargo:"DIRETOR ADMINISTRATIVO",
+rg:"06-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"63214",
+diretoria:"DIRETORIA DE ENSINO BAURU",
+municipio:"BAURU"
+},
+
+"100000000007":{
+tipo:"COMISSAO",
+nome:"JULIANA CRISTINA ALVES",
+cargo:"SUPERVISOR DE ENSINO",
+rg:"07-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"21478",
+diretoria:"DIRETORIA DE ENSINO SANTOS",
+municipio:"SANTOS"
+},
+
+"100000000008":{
+tipo:"COMISSAO",
+nome:"FERNANDO GOMES ROCHA",
+cargo:"ASSISTENTE TECNICO",
+rg:"08-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"99874",
+diretoria:"DIRETORIA DE ENSINO RIBEIRAO PRETO",
+municipio:"RIBEIRAO PRETO"
+},
+
+"100000000009":{
+tipo:"COMISSAO",
+nome:"LUCIANA MARTINS",
+cargo:"DIRETOR REGIONAL",
+rg:"09-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"78542",
+diretoria:"DIRETORIA DE ENSINO SOROCABA",
+municipio:"SOROCABA"
+},
+
+"100000000010":{
+tipo:"COMISSAO",
+nome:"GUSTAVO HENRIQUE LOPES",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"10-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"36541",
+diretoria:"DIRETORIA DE ENSINO PIRACICABA",
+municipio:"PIRACICABA"
+},
+
+"100000000011":{
+tipo:"COMISSAO",
+nome:"PAULO ROBERTO FERREIRA",
+cargo:"SUPERVISOR TECNICO",
+rg:"11-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"41258",
+diretoria:"DIRETORIA DE ENSINO ABC",
+municipio:"SANTO ANDRE"
+},
+
+"100000000012":{
+tipo:"COMISSAO",
+nome:"VANESSA ALMEIDA COSTA",
+cargo:"ASSISTENTE TECNICO",
+rg:"12-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"65412",
+diretoria:"DIRETORIA DE ENSINO ITAPEVI",
+municipio:"ITAPEVI"
+},
+
+"100000000013":{
+tipo:"COMISSAO",
+nome:"RAFAEL MENDES SILVA",
+cargo:"DIRETOR ADMINISTRATIVO",
+rg:"13-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"78945",
+diretoria:"DIRETORIA DE ENSINO JUNDIAI",
+municipio:"JUNDIAI"
+},
+
+"100000000014":{
+tipo:"COMISSAO",
+nome:"MONICA APARECIDA LIMA",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"14-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"32147",
+diretoria:"DIRETORIA DE ENSINO TAUBATE",
+municipio:"TAUBATE"
+},
+
+"100000000015":{
+tipo:"COMISSAO",
+nome:"RODRIGO ALVES PEREIRA",
+cargo:"SUPERVISOR TECNICO",
+rg:"15-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"74125",
+diretoria:"DIRETORIA DE ENSINO ARARAQUARA",
+municipio:"ARARAQUARA"
+},
+
+"100000000016":{
+tipo:"COMISSAO",
+nome:"SILVIA CRISTINA MORAES",
+cargo:"ASSISTENTE TECNICO",
+rg:"16-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"85214",
+diretoria:"DIRETORIA DE ENSINO MARILIA",
+municipio:"MARILIA"
+},
+
+"100000000017":{
+tipo:"COMISSAO",
+nome:"EDUARDO LIMA COSTA",
+cargo:"DIRETOR TECNICO",
+rg:"17-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"65478",
+diretoria:"DIRETORIA DE ENSINO SAO VICENTE",
+municipio:"SAO VICENTE"
+},
+
+"100000000018":{
+tipo:"COMISSAO",
+nome:"PRISCILA FERNANDES",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"18-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"95124",
+diretoria:"DIRETORIA DE ENSINO DIADEMA",
+municipio:"DIADEMA"
+},
+
+"100000000019":{
+tipo:"COMISSAO",
+nome:"TIAGO HENRIQUE SILVA",
+cargo:"SUPERVISOR TECNICO",
+rg:"19-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"35741",
+diretoria:"DIRETORIA DE ENSINO MAUA",
+municipio:"MAUA"
+},
+
+"100000000020":{
+tipo:"COMISSAO",
+nome:"AMANDA GOMES ROCHA",
+cargo:"ASSISTENTE TECNICO",
+rg:"20-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"75369",
+diretoria:"DIRETORIA DE ENSINO BARRETOS",
+municipio:"BARRETOS"
+},
+
+"100000000021":{
+tipo:"COMISSAO",
+nome:"DANIEL PEREIRA COSTA",
+cargo:"DIRETOR REGIONAL",
+rg:"21-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"25874",
+diretoria:"DIRETORIA DE ENSINO FRANCA",
+municipio:"FRANCA"
+},
+
+"100000000022":{
+tipo:"COMISSAO",
+nome:"ROSELI APARECIDA SOUZA",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"22-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"96325",
+diretoria:"DIRETORIA DE ENSINO LIMEIRA",
+municipio:"LIMEIRA"
+},
+
+"100000000023":{
+tipo:"COMISSAO",
+nome:"FELIPE MARTINS ALVES",
+cargo:"SUPERVISOR DE ENSINO",
+rg:"23-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"14785",
+diretoria:"DIRETORIA DE ENSINO RIO CLARO",
+municipio:"RIO CLARO"
+},
+
+"100000000024":{
+tipo:"COMISSAO",
+nome:"ELIANA FERNANDES COSTA",
+cargo:"ASSISTENTE TECNICO",
+rg:"24-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"65478",
+diretoria:"DIRETORIA DE ENSINO CATANDUVA",
+municipio:"CATANDUVA"
+},
+
+"100000000025":{
+tipo:"COMISSAO",
+nome:"ALEX SANDRO BARBOSA",
+cargo:"DIRETOR ADMINISTRATIVO",
+rg:"25-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"78965",
+diretoria:"DIRETORIA DE ENSINO BOTUCATU",
+municipio:"BOTUCATU"
+},
+
+"100000000026":{
+tipo:"COMISSAO",
+nome:"MARCIA HELENA LIMA",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"26-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"21456",
+diretoria:"DIRETORIA DE ENSINO ASSIS",
+municipio:"ASSIS"
+},
+
+"100000000027":{
+tipo:"COMISSAO",
+nome:"VINICIUS GOMES PEREIRA",
+cargo:"SUPERVISOR TECNICO",
+rg:"27-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"87412",
+diretoria:"DIRETORIA DE ENSINO TUPA",
+municipio:"TUPA"
+},
+
+"100000000028":{
+tipo:"COMISSAO",
+nome:"LETICIA MORAES SILVA",
+cargo:"ASSISTENTE TECNICO",
+rg:"28-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"96587",
+diretoria:"DIRETORIA DE ENSINO AVARE",
+municipio:"AVARE"
+},
+
+"100000000029":{
+tipo:"COMISSAO",
+nome:"HUGO FERNANDO ALVES",
+cargo:"DIRETOR TECNICO",
+rg:"29-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"74128",
+diretoria:"DIRETORIA DE ENSINO ITU",
+municipio:"ITU"
+},
+
+"100000000030":{
+tipo:"COMISSAO",
+nome:"SANDRA CRISTINA COSTA",
+cargo:"ASSISTENTE EXECUTIVO",
+rg:"30-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"35714",
+diretoria:"DIRETORIA DE ENSINO MOGI DAS CRUZES",
+municipio:"MOGI DAS CRUZES"
+},
+
+/* =========================================================
+   30 REGISTROS - PROFESSORES
+========================================================= */
+
+
+"123456789":{ 
+tipo:"PROFESSOR",
+nome:"CARLOS EDUARDO SILVA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"31-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"12345",
+diretoria:"CAMPINAS",
+municipio:"CAMPINAS"
+},
+
+"234567891":{
+tipo:"PROFESSOR",
+nome:"ANA PAULA FERNANDES",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"32-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"45678",
+diretoria:"GUARULHOS",
+municipio:"GUARULHOS"
+},
+
+"345678912":{
+tipo:"PROFESSOR",
+nome:"MARCOS VINICIUS COSTA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"33-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"78954",
+diretoria:"SANTOS",
+municipio:"SANTOS"
+},
+
+"456789123":{
+tipo:"PROFESSOR",
+nome:"PATRICIA ALMEIDA SOUZA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"34-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"95124",
+diretoria:"OSASCO",
+municipio:"OSASCO"
+},
+
+"567891234":{
+tipo:"PROFESSOR",
+nome:"FERNANDO HENRIQUE LIMA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"35-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"35741",
+diretoria:"SOROCABA",
+municipio:"SOROCABA"
+},
+
+"678912345":{
+tipo:"PROFESSOR",
+nome:"JULIANA MARTINS ROCHA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"36-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"85214",
+diretoria:"BAURU",
+municipio:"BAURU"
+},
+
+"789123456":{
+tipo:"PROFESSOR",
+nome:"RICARDO GOMES SILVA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"37-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"75369",
+diretoria:"PIRACICABA",
+municipio:"PIRACICABA"
+},
+
+"891234567":{
+tipo:"PROFESSOR",
+nome:"LUCAS FERNANDES COSTA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"38-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"45632",
+diretoria:"RIBEIRAO PRETO",
+municipio:"RIBEIRAO PRETO"
+},
+
+"912345678":{
+tipo:"PROFESSOR",
+nome:"MONICA CRISTINA ALVES",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"39-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"95175",
+diretoria:"TAUBATE",
+municipio:"TAUBATE"
+},
+
+"135792468":{
+tipo:"PROFESSOR",
+nome:"PAULO SERGIO LIMA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"40-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"35789",
+diretoria:"ABC",
+municipio:"SANTO ANDRE"
+},
+
+"246813579":{
+tipo:"PROFESSOR",
+nome:"RENATA SOARES BARBOSA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"41-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"25874",
+diretoria:"ITAPEVI",
+municipio:"ITAPEVI"
+},
+
+"357924681":{
+tipo:"PROFESSOR",
+nome:"JOSE ROBERTO COSTA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"42-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"96325",
+diretoria:"JUNDIAI",
+municipio:"JUNDIAI"
+},
+
+"468135792":{
+tipo:"PROFESSOR",
+nome:"MARIANA FERREIRA LOPES",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"43-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"14785",
+diretoria:"ARARAQUARA",
+municipio:"ARARAQUARA"
+},
+
+"579246813":{
+tipo:"PROFESSOR",
+nome:"GABRIEL HENRIQUE SOUZA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"44-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"65478",
+diretoria:"PRESIDENTE PRUDENTE",
+municipio:"PRESIDENTE PRUDENTE"
+},
+
+"681357924":{
+tipo:"PROFESSOR",
+nome:"VANESSA APARECIDA LIMA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"45-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"78965",
+diretoria:"MARILIA",
+municipio:"MARILIA"
+},
+
+"792468135":{
+tipo:"PROFESSOR",
+nome:"ANDRE LUIZ MARTINS",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"46-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"21456",
+diretoria:"SAO CARLOS",
+municipio:"SAO CARLOS"
+},
+
+"813579246":{
+tipo:"PROFESSOR",
+nome:"SILVIA CRISTINA ALMEIDA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"47-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"87412",
+diretoria:"FRANCA",
+municipio:"FRANCA"
+},
+
+"924681357":{
+tipo:"PROFESSOR",
+nome:"FABIO HENRIQUE ROCHA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"48-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"96587",
+diretoria:"LIMEIRA",
+municipio:"LIMEIRA"
+},
+
+"147258369":{
+tipo:"PROFESSOR",
+nome:"ROSELI APARECIDA SOUZA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"49-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"74128",
+diretoria:"CATANDUVA",
+municipio:"CATANDUVA"
+},
+
+"258369147":{
+tipo:"PROFESSOR",
+nome:"TIAGO ALVES PEREIRA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"50-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"35714",
+diretoria:"BOTUCATU",
+municipio:"BOTUCATU"
+},
+
+"369147258":{
+tipo:"PROFESSOR",
+nome:"LETICIA FERNANDES LIMA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"51-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"95111",
+diretoria:"ASSIS",
+municipio:"ASSIS"
+},
+
+"471582693":{
+tipo:"PROFESSOR",
+nome:"DANIEL GOMES COSTA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"52-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"45677",
+diretoria:"TUPA",
+municipio:"TUPA"
+},
+
+"582693471":{
+tipo:"PROFESSOR",
+nome:"MARCIA HELENA BARBOSA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"53-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"75331",
+diretoria:"AVARE",
+municipio:"AVARE"
+},
+
+"693471582":{
+tipo:"PROFESSOR",
+nome:"EDUARDO MARTINS SILVA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"54-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"85225",
+diretoria:"ITU",
+municipio:"ITU"
+},
+
+"714825936":{
+tipo:"PROFESSOR",
+nome:"PRISCILA ALMEIDA ROCHA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"55-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"21499",
+diretoria:"MOGI DAS CRUZES",
+municipio:"MOGI DAS CRUZES"
+},
+
+"825936147":{
+tipo:"PROFESSOR",
+nome:"HUGO FERNANDO COSTA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"56-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"65499",
+diretoria:"DIADEMA",
+municipio:"DIADEMA"
+},
+
+"936147258":{
+tipo:"PROFESSOR",
+nome:"ELIANA CRISTINA SOUZA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"57-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"74155",
+diretoria:"MAUA",
+municipio:"MAUA"
+},
+
+"159357486":{
+tipo:"PROFESSOR",
+nome:"VINICIUS HENRIQUE ALVES",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"58-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"35777",
+diretoria:"BARRETOS",
+municipio:"BARRETOS"
+},
+
+"357159486":{
+tipo:"PROFESSOR",
+nome:"SANDRA APARECIDA LIMA",
+cargo:"PROFESSOR EDUCACAO BASICA II",
+rg:"59-",
+subq:"SQC-II",
+qse:"QSE",
+ua:"95144",
+diretoria:"SAO JOSE DOS CAMPOS",
+municipio:"SAO JOSE DOS CAMPOS"
+},
+
+"486159357":{
+tipo:"PROFESSOR",
+nome:"ALEXANDRE PEREIRA ROCHA",
+cargo:"PROFESSOR EDUCACAO BASICA I",
+rg:"60-",
+subq:"SQC-I",
+qse:"QSE",
+ua:"45655",
+diretoria:"JACAREI",
+municipio:"JACAREI"
+},
+
+};
+
+/* =========================
+   BUSCAR SERVIDOR
+========================= */
+
+const servidor = servidores[rg];
+
+if(!servidor){
+
+    document.getElementById("resultado").innerHTML =
+    "RG NÃO ENCONTRADO";
+
+}else{
+
+    /* SO EXIBE TELA PARA PROFESSOR */
+
+    if(servidor.tipo == "PROFESSOR"){
+
+        /* =========================
+   DESCOBRE UA DE ORIGEM ATUAL
+   (ultima destino ou cadastro)
+========================= */
+
+const eventosAnteriores =
+    JSON.parse(localStorage.getItem("eventosRT")) || [];
+
+const eventosDoRG = eventosAnteriores.filter(
+    e => String(e.rg) === String(rg)
+);
+
+/* SE JA TEM HISTORICO, PEGA O ULTIMO DESTINO */
+let uaOrigemAtual, dirOrigemAtual, munOrigemAtual;
+
+if(eventosDoRG.length > 0){
+
+    const ultimo = eventosDoRG[eventosDoRG.length - 1];
+
+    uaOrigemAtual  = ultimo.uaDestino;
+    dirOrigemAtual = ultimo.nomeUADestino || ultimo.uaDestino;
+    munOrigemAtual = ultimo.municipioDestino;
+
+} else {
+
+    /* PRIMEIRA VEZ: USA DADOS DO CADASTRO */
+    uaOrigemAtual  = servidor.ua;
+    dirOrigemAtual = servidor.diretoria;
+    munOrigemAtual = servidor.municipio;
+
+}
+
+const telaFinal = `
+RG: ${rg} 1 - SP   ${servidor.nome}
+
+CARGO: ${servidor.cargo}      F/NIV 3 -          SUBQ: ${servidor.subq} / ${servidor.qse}
+NATUREZA/PROV/PREECH: CONTRATO
+
+MOTIVO: 1 MUD SEDE CONTR FREQ
+
+- DE :
+U.A. : ${uaOrigemAtual}      ${dirOrigemAtual}
+MUN. :            ${munOrigemAtual}
+
+- PARA:
+U.A. : <input type="text" id="uaPara" class="input-pequeno">   <span id="nomeUA"></span>
+MUN. : <input type="text" id="munPara" class="input-medio">
+
+A PARTIR DE:  <input type="date" id="dataPara" class="input-data">
+ATO OFICIAL:      ((RES.,PORT,DECR,SAP.),ORGAO))   NUM:          ANO:
+PUBL EM :
+`;
+
+        document.getElementById("resultado").innerHTML = telaFinal;
+
+        /* =========================
+           REFERÊNCIAS DOS CAMPOS
+        ========================= */
+
+        const uaInput   = document.getElementById("uaPara");
+        const munInput  = document.getElementById("munPara");
+        const dataInput = document.getElementById("dataPara");
+        const btnContinuar = document.getElementById("btnContinuar");
+
+        /* =========================
+           BASE U.A.
+        ========================= */
+
+        const unidades = {
+            "20901":{ nome:"ADAMANTINA",             municipio:"ADAMANTINA" },
+            "20401":{ nome:"AMERICANA",               municipio:"AMERICANA" },
+            "21001":{ nome:"ASSIS",                   municipio:"ASSIS" },
+            "20301":{ nome:"APIAI",                   municipio:"APIAI" },
+            "10401":{ nome:"CAIEIRAS",                municipio:"CAIEIRAS" },
+            "20501":{ nome:"ARARAQUARA",              municipio:"ARARAQUARA" },
+            "20417":{ nome:"CAMPINAS LESTE",          municipio:"CAMPINAS" },
+            "20302":{ nome:"AVARE",                   municipio:"AVARE" },
+            "20502":{ nome:"BARRETOS",                municipio:"BARRETOS" },
+            "20601":{ nome:"BAURU",                   municipio:"BAURU" },
+            "20803":{ nome:"BIRIGUI",                 municipio:"BIRIGUI" },
+            "20303":{ nome:"BOTUCATU",                municipio:"BOTUCATU" },
+            "20403":{ nome:"BRAGANCA PAULISTA",       municipio:"BRAGANCA PAULISTA" },
+            "10316":{ nome:"CENTRO SUL",              municipio:"SAO PAULO" },
+            "10601":{ nome:"DIADEMA",                 municipio:"DIADEMA" },
+            "20202":{ nome:"GUARATINGUETA",           municipio:"GUARATINGUETA" },
+            "10402":{ nome:"GUARULHOS SUL",           municipio:"GUARULHOS" },
+            "20208":{ nome:"CARAGUATATUBA",           municipio:"CARAGUATATUBA" },
+            "10701":{ nome:"CARAPICUIBA",             municipio:"CARAPICUIBA" },
+            "20701":{ nome:"CATANDUVA",               municipio:"CATANDUVA" },
+            "10102":{ nome:"CENTRO",                  municipio:"SAO PAULO" },
+            "10312":{ nome:"CENTRO OESTE",            municipio:"SAO PAULO" },
+            "10703":{ nome:"ITAPEVI",                 municipio:"ITAPEVI" },
+            "10208":{ nome:"LESTE 4",                 municipio:"SAO PAULO" },
+            "20909":{ nome:"MIRANTE DO PARANAPANEMA", municipio:"MIRANTE DO PARANAPANEMA" },
+            "20504":{ nome:"FRANCA",                  municipio:"FRANCA" },
+            "10101":{ nome:"NORTE 1",                 municipio:"SAO PAULO" },
+            "10403":{ nome:"GUARULHOS NORTE",         municipio:"GUARULHOS" },
+            "10104":{ nome:"NORTE 2",                 municipio:"SAO PAULO" },
+            "10702":{ nome:"ITAPECERICA DA SERRA",    municipio:"ITAPECERICA DA SERRA" },
+            "10704":{ nome:"OSASCO",                  municipio:"OSASCO" },
+            "20908":{ nome:"SANTO ANASTACIO",         municipio:"SANTO ANASTACIO" },
+            "10603":{ nome:"SANTO ANDRE",             municipio:"SANTO ANDRE" },
+            "20102":{ nome:"SANTOS",                  municipio:"SANTOS" },
+            "20313":{ nome:"ITARARE",                 municipio:"ITARARE" },
+            "20413":{ nome:"SAO JOAO DA BOA VISTA",   municipio:"SAO JOAO DA BOA VISTA" },
+            "20506":{ nome:"JABOTICABAL",             municipio:"JABOTICABAL" },
+            "20207":{ nome:"JACAREI",                 municipio:"JACAREI" },
+            "20703":{ nome:"JALES",                   municipio:"JALES" },
+            "20602":{ nome:"JAU",                     municipio:"JAU" },
+            "20704":{ nome:"JOSE BONIFACIO",          municipio:"JOSE BONIFACIO" },
+            "20310":{ nome:"VOTORANTIM",              municipio:"VOTORANTIM" },
+            "10207":{ nome:"LESTE 1",                 municipio:"SAO PAULO" },
+            "10210":{ nome:"LESTE 2",                 municipio:"SAO PAULO" },
+            "10211":{ nome:"LESTE 3",                 municipio:"SAO PAULO" },
+            "20801":{ nome:"ANDRADINA",               municipio:"ANDRADINA" },
+            "10205":{ nome:"LESTE 5",                 municipio:"SAO PAULO" },
+            "20408":{ nome:"LIMEIRA",                 municipio:"LIMEIRA" },
+            "20604":{ nome:"LINS",                    municipio:"LINS" },
+            "21003":{ nome:"MARILIA",                 municipio:"MARILIA" },
+            "10602":{ nome:"MAUA",                    municipio:"MAUA" },
+            "21101":{ nome:"MIRACATU",                municipio:"MIRACATU" },
+            "20802":{ nome:"ARACATUBA",               municipio:"ARACATUBA" },
+            "10501":{ nome:"MOGI DAS CRUZES",         municipio:"MOGI DAS CRUZES" },
+            "20409":{ nome:"MOGI MIRIM",              municipio:"MOGI MIRIM" },
+            "20404":{ nome:"CAMPINAS OESTE",          municipio:"CAMPINAS" },
+            "20419":{ nome:"CAPIVARI",                municipio:"CAPIVARI" },
+            "20702":{ nome:"FERNANDOPOLIS",           municipio:"FERNANDOPOLIS" },
+            "21004":{ nome:"OURINHOS",                municipio:"OURINHOS" },
+            "20804":{ nome:"PENAPOLIS",               municipio:"PENAPOLIS" },
+            "20204":{ nome:"PINDAMONHANGABA",         municipio:"PINDAMONHANGABA" },
+            "20410":{ nome:"PIRACICABA",              municipio:"PIRACICABA" },
+            "20311":{ nome:"PIRAJU",                  municipio:"PIRAJU" },
+            "20411":{ nome:"PIRASSUNUNGA",            municipio:"PIRASSUNUNGA" },
+            "20904":{ nome:"PRESIDENTE PRUDENTE",     municipio:"PRESIDENTE PRUDENTE" },
+            "21102":{ nome:"REGISTRO",                municipio:"REGISTRO" },
+            "20507":{ nome:"RIBEIRAO PRETO",          municipio:"RIBEIRAO PRETO" },
+            "20304":{ nome:"ITAPETININGA",            municipio:"ITAPETININGA" },
+            "20305":{ nome:"ITAPEVA",                 municipio:"ITAPEVA" },
+            "10503":{ nome:"ITAQUAQUECETUBA",         municipio:"ITAQUAQUECETUBA" },
+            "10606":{ nome:"SAO BERNARDO DO CAMPO",   municipio:"SAO BERNARDO DO CAMPO" },
+            "20509":{ nome:"SAO CARLOS",              municipio:"SAO CARLOS" },
+            "20306":{ nome:"ITU",                     municipio:"ITU" },
+            "20510":{ nome:"SAO JOAQUIM DA BARRA",    municipio:"SAO JOAQUIM DA BARRA" },
+            "20710":{ nome:"SAO JOSE DO RIO PRETO",   municipio:"SAO JOSE DO RIO PRETO" },
+            "20205":{ nome:"SAO JOSE DOS CAMPOS",     municipio:"SAO JOSE DOS CAMPOS" },
+            "20307":{ nome:"SAO ROQUE",               municipio:"SAO ROQUE" },
+            "20103":{ nome:"SAO VICENTE",             municipio:"SAO VICENTE" },
+            "20512":{ nome:"SERTAOZINHO",             municipio:"SERTAOZINHO" },
+            "20308":{ nome:"SOROCABA",                municipio:"SOROCABA" },
+            "10317":{ nome:"SUL 1",                   municipio:"SAO PAULO" },
+            "10314":{ nome:"SUL 2",                   municipio:"SAO PAULO" },
+            "10318":{ nome:"SUL 3",                   municipio:"SAO PAULO" },
+            "20415":{ nome:"SUMARE",                  municipio:"SUMARE" },
+            "10502":{ nome:"SUZANO",                  municipio:"SUZANO" },
+            "10706":{ nome:"TABOAO DA SERRA",         municipio:"TABOAO DA SERRA" },
+            "20511":{ nome:"TAQUARITINGA",            municipio:"TAQUARITINGA" },
+            "20206":{ nome:"TAUBATE",                 municipio:"TAUBATE" },
+            "21006":{ nome:"TUPA",                    municipio:"TUPA" },
+            "20407":{ nome:"JUNDIAI",                 municipio:"JUNDIAI" },
+            "20711":{ nome:"VOTUPORANGA",             municipio:"VOTUPORANGA" }
+        };
+
+        /* =========================
+           AUTOCOMPLETAR MUNICIPIO
+        ========================= */
+
+        uaInput.addEventListener("keyup", function(){
+
+            const codigo = uaInput.value.trim();
+            const nomeUA = document.getElementById("nomeUA");
+
+            if(unidades[codigo]){
+
+                nomeUA.innerHTML    = unidades[codigo].nome;
+                nomeUA.style.color  = "#000";
+                nomeUA.style.fontWeight = "bold";
+                munInput.value      = unidades[codigo].municipio;
+
+            }else{
+
+                nomeUA.innerHTML    = codigo ? "U.A. INVALIDA" : "";
+                nomeUA.style.color  = "red";
+                nomeUA.style.fontWeight = "bold";
+                munInput.value      = "";
+
+            }
+
+        });
+
+        /* =========================
+           BOTAO CONTINUAR
+        ========================= */
+
+        btnContinuar.addEventListener("click", function(){
+
+            /* REMOVE ERRO ANTERIOR */
+            const erroAnt = document.getElementById("mensagemErro");
+            if(erroAnt) erroAnt.remove();
+
+            const codigoUA = uaInput.value.trim();
+            const mun      = munInput.value.trim();
+            const data     = dataInput.value;
+            let erro       = "";
+
+            if(codigoUA === ""){
+                erro = "PAE052 - INFORME A U.A.";
+            } else if(!unidades[codigoUA]){
+                erro = "PAE052 - U.A. INVALIDA";
+            } else if(mun === ""){
+                erro = "PAE052 - INFORME O MUNICIPIO";
+            } else if(data === ""){
+    erro = "PAE052 - INFORME A DATA";
+} else {
+    /* VALIDA SE A DATA É POSTERIOR À ÚLTIMA VIGÊNCIA */
+    const eventosDoRGAtual = (JSON.parse(localStorage.getItem("eventosRT")) || [])
+        .filter(e => String(e.rg) === String(rg));
+
+    if(eventosDoRGAtual.length > 0){
+        const ultimo = eventosDoRGAtual[eventosDoRGAtual.length - 1];
+        const partes = ultimo.data.split("/");
+        const dataUltimaISO = `${partes[2]}-${partes[1]}-${partes[0]}`;
+        if(data <= dataUltimaISO){
+            erro = `PAE052 - DATA DEVE SER POSTERIOR A ${ultimo.data}`;
+        }
+    }
+}
+
+            /* EXIBE ERRO SE HOUVER */
+            if(erro !== ""){
+
+                const divErro = document.createElement("div");
+                divErro.id = "mensagemErro";
+                divErro.style.marginTop    = "20px";
+                divErro.style.color        = "red";
+                divErro.style.fontWeight   = "bold";
+                divErro.innerHTML          = erro;
+                document.querySelector(".footer-text").before(divErro);
+                return;
+
+            }
+
+            /* =========================
+               REGISTRAR EVENTO (1x)
+            ========================= */
+
+            /* FORMATA DATA DD/MM/AAAA */
+            const [ano, mes, dia] = data.split("-");
+            const dataFormatada   = `${dia}/${mes}/${ano}`;
+
+            const nomeUADestino =
+                unidades[codigoUA]
+                ? unidades[codigoUA].nome
+                : codigoUA;
+
+            let eventosRT =
+                JSON.parse(localStorage.getItem("eventosRT")) || [];
+
+            const novoEvento = {
+    rg:               rg,
+    nome:             servidor.nome,
+    cargo:            servidor.cargo,
+    uaOrigem:         uaOrigemAtual,       /* <- ORIGEM DINAMICA */
+    directoriaOrigem: dirOrigemAtual,      /* <- ORIGEM DINAMICA */
+    municipioOrigem:  munOrigemAtual,      /* <- ORIGEM DINAMICA */
+    uaDestino:        codigoUA,
+    nomeUADestino:    nomeUADestino,
+    municipioDestino: mun,
+    data:             dataFormatada,
+    dataRegistro:     new Date().toLocaleString("pt-BR")
+};
+
+            eventosRT.push(novoEvento);
+            localStorage.setItem("eventosRT", JSON.stringify(eventosRT));
+
+            /* =========================
+               MENSAGEM DE SUCESSO
+            ========================= */
+
+            const msg = document.getElementById("mensagemSistema");
+            msg.innerHTML        = "OPERACAO EFETUADA COM SUCESSO";
+            msg.style.color      = "green";
+            msg.style.fontWeight = "bold";
+            msg.style.marginTop  = "8px";
+
+            /* DESABILITA BOTAO PARA NAO DUPLICAR */
+            btnContinuar.disabled = true;
+
+        });
+
+    } /* fim if PROFESSOR */
+
+} /* fim else servidor encontrado */
+
+</script>
+
+</body>
+</html>

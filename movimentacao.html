@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Movimentação Funcional</title>
+
+<style>
+
+body{
+    margin:0;
+    background:#dcdcdc;
+    font-family:"Courier New", monospace;
+}
+
+.topo{
+    width:100%;
+    background:#efefef;
+    border-bottom:1px solid #999;
+    padding:5px 0;
+}
+
+.topo-conteudo{
+    width:1100px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:14px;
+}
+
+.logo{
+    text-align:right;
+    font-size:11px;
+}
+
+.container{
+    width:1100px;
+    margin:20px auto;
+}
+
+.titulo{
+    color:red;
+    font-size:18px;
+}
+
+.subtitulo{
+    font-size:26px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.linha{
+    border-top:4px solid black;
+    margin:10px 0 25px 0;
+}
+
+.info-topo{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:40px;
+}
+
+.coluna{
+    line-height:1.7;
+    font-size:28px;
+}
+
+.dados{
+    font-size:28px;
+    line-height:2;
+}
+
+.input-pequeno{
+    width:180px;
+    height:35px;
+    border:3px solid #333;
+    background:white;
+    font-size:24px;
+}
+
+.input-data{
+    width:220px;
+    height:40px;
+    font-size:24px;
+}
+
+.botoes{
+    margin-top:40px;
+    display:flex;
+    gap:20px;
+}
+
+.botao{
+    background:#9db0d8;
+    border:2px solid #333;
+    padding:15px 35px;
+    font-size:26px;
+    cursor:pointer;
+    font-family:Arial;
+    font-weight:bold;
+}
+
+.mensagem{
+    margin-top:30px;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.sucesso{
+    color:green;
+}
+
+.erro{
+    color:red;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topo">
+    <div class="topo-conteudo">
+
+        <div>
+            Portal do Governo &nbsp;&nbsp;
+            Cidadão.SP &nbsp;&nbsp;
+            Investimentos.SP
+        </div>
+
+        <div class="logo">
+            GOVERNO DO ESTADO DE SÃO PAULO<br>
+            Secretaria da Educação
+        </div>
+
+    </div>
+</div>
+
+<div class="container">
+
+    <div class="titulo">
+        Governo do Estado de São Paulo
+    </div>
+
+    <div class="subtitulo">
+        Secretaria da Educação
+    </div>
+
+    <div class="linha"></div>
+
+    <div class="info-topo">
+
+        <div class="coluna">
+            MPAEH0A<br>
+            04.1.1
+        </div>
+
+        <div class="coluna">
+            SECR EDUCACAO - CADASTRO FUNCIONAL<br>
+            MUDANCA DE SEDE DE CONTROLE FREQUENCIA
+        </div>
+
+        <div class="coluna">
+            21/05/26<br>
+            11.33.05
+        </div>
+
+    </div>
+
+    <div class="dados">
+
+        RG: 200000000001 1 - SP &nbsp;&nbsp; CARLOS EDUARDO SILVA
+
+        <br><br>
+
+        CARGO: PROFESSOR EDUCACAO BASICA II
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        R/GRAU 31-
+
+        <br>
+
+        SUBQ: SQC-II / QSE
+
+        <br><br>
+
+        NATUREZA/PROV/PREECH: PROFESSOR
+
+        <br><br>
+
+        MOTIVO: 1 MUD SEDE CONTR FREQ
+
+        <br><br>
+
+        - DE :
+
+        <br>
+
+        U.A. : 12345
+        &nbsp;&nbsp;&nbsp;&nbsp;
+        DIRETORIA DE ENSINO CAMPINAS
+
+        <br>
+
+        MUN. : CAMPINAS
+
+        <br><br>
+
+        - PARA:
+
+        <br><br>
+
+        U.A. :
+        <input type="text"
+               id="uaDestino"
+               class="input-pequeno">
+
+        <br><br>
+
+        MUN. :
+        <input type="text"
+               id="munDestino"
+               class="input-pequeno">
+
+        <br><br>
+
+        A PARTIR DE:
+
+        <br>
+
+        <input type="date"
+               id="dataInicio"
+               class="input-data">
+
+        <br><br>
+
+        ATO OFICIAL:
+        ((RES.,PORT,DECR,SAP.),ORGAO))
+
+        <br><br>
+
+        PUBL. EM :
+
+    </div>
+
+    <div id="mensagemSistema" class="mensagem"></div>
+
+    <div class="botoes">
+
+        <button class="botao"
+                onclick="continuarOperacao()">
+            Continuar
+        </button>
+
+        <button class="botao">
+            Menu Principal
+        </button>
+
+        <button class="botao">
+            Retornar
+        </button>
+
+        <button class="botao">
+            Voltar (F8)
+        </button>
+
+        <button class="botao">
+            Encerrar
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+function continuarOperacao(){
+
+    const ua =
+    document.getElementById("uaDestino")
+    .value.trim();
+
+    const mun =
+    document.getElementById("munDestino")
+    .value.trim();
+
+    const data =
+    document.getElementById("dataInicio")
+    .value.trim();
+
+    const mensagem =
+    document.getElementById("mensagemSistema");
+
+    if(
+        ua === "" ||
+        mun === "" ||
+        data === ""
+    ){
+
+        mensagem.innerHTML =
+        '<span class="erro">' +
+        'PAE052 - PREENCHA TODOS OS CAMPOS' +
+        '</span>';
+
+        return;
+    }
+
+    mensagem.innerHTML =
+    '<span class="sucesso">' +
+    'OPERACAO EFETUADA COM SUCESSO' +
+    '</span>';
+}
+
+</script>
+
+</body>
+</html>
